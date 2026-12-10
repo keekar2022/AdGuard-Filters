@@ -178,6 +178,14 @@
 @@||firebaselogging-pa.googleapis.com^$analytics
 @@||cf.iadsdk.apple.com^$analytics
 @@||mask.icloud.com^$analytics
+@@||mobile.events.data.microsoft.com^$Azure_Access
+@@||cf.iadsdk.apple.com^$Apple_Services
+@@||mask.icloud.com^$Apple_Services
+@@||dit.whatsapp.net^$Facebook_Services
+@@||collector.github.com^$Azure_Access
+@@||tailscale.com^$Tailscale_VPN
+@@||console.tailscale.com^$Tailscale_VPN
+@@||login.tailscale.com^$Tailscale_VPN
 
-! Updated on: 19 Sep 2026
-! Total Domains in this list: 179
+! Updated on: 11 Dec 2026
+! Total Domains in this list: 184
