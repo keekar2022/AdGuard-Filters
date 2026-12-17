@@ -1,8 +1,8 @@
 ! Title: AdGuard DNS Allow List
 ! Maintained by: Mukesh Kesharwani
 ! Original Update: 18 Dec 2026
-! Description: Consolidated, grouped, alphabetically sorted and deduplicated
-! Format: AdGuard DNS Filtering Rules
+! Description: Sorted, grouped, deduplicated and syntax-corrected
+! Syntax: AdGuard DNS Filtering Rules
 !
 ! ============================================================
 ! 01. ADOBE
