@@ -1,198 +1,212 @@
-! Title: Adguard DNS Allow List Compiled by Mukesh Kesharwani
-||crashlogs.whatsapp.net^$messaging
-||dit.whatsapp.net^$messaging
-||dit.whatsapp.com^$14Jan2025
-! Above three are for PfSense Testing
+! Title: AdGuard DNS Allow List
+! Maintained by: Mukesh Kesharwani
+! Original Update: 18 Dec 2026
+! Description: Consolidated, grouped, alphabetically sorted and deduplicated
+! Format: AdGuard DNS Filtering Rules
+!
+! ============================================================
+! 01. ADOBE
+! ============================================================
 
-! WhatsApp Servers 
-@@||crashlogs.whatsapp.net^$messaging
-@@||dit.whatsapp.net^$messaging
-@@||dit.whatsapp.com^$14Jan2025
-@@||dit.whatsapp.net^$analytics
+@@||cc-api-data.adobe.io^
+@@||geo2.adobe.com^
 
-@@||beacons.gvt1.com^$tracking
-@@||beacons.gvt2.com^$tracking
-@@||beacons.gvt3.com^$tracking
-@@||beacons.gvt4.com^$tracking
-@@||beacons2.gvt2.com^$tracking
-@@||beacons3.gvt2.com^$tracking
-@@||beacons4.gvt2.com^$tracking
-@@||beacons5.gvt2.com^$tracking
-@@||beacons5.gvt3.com^$tracking
-@@||beacons.gcp.gvt2.com^$tracking
-@@||e2cs39.gcp.gvt2.com^$tracking
-@@||e2c37.gcp.gvt2.com^$tracking
-@@||e2c19.gcp.gvt2.com^$tracking
-@@||dpm.demdex.net^$analytics
-@@||aka-cdn.adtech.de^$ads
-@@||ecn.dev.virtualearth.net^$Jan25Discovery
+! ============================================================
+! 02. ADVERTISING, ANALYTICS AND TRACKING
+! ============================================================
 
-! Microsoft Servers 
-@@||browser.events.data.microsoft.com^$telemetry
-@@||login.mso.msidentity.com^$MicrosoftLogin
-@@||login.microsoftonline.com^$MicrosoftLogin
-@@||teams.events.data.microsoft.com^$14Jan2025
-@@||mobile.events.data.microsoft.com^$important
+@@||aka-cdn.adtech.de^
+@@||amp.analytics-debugger.com^
+@@||amp.casalemedia.com^
+@@||api.ibeat-analytics.com^
+@@||att-conversions.appsflyersdk.com^
+@@||cdn.segment.com^
+@@||dpm.demdex.net^
+@@||m.stripe.com^
+@@||o515678.ingest.sentry.io^
+@@||sentry.io^
+@@||trk.pinterest.com^
+@@||www.google-analytics.com^
+@@||www.googletagmanager.com^
 
-! Apple Servers 
-@@||iadsdk.apple.com^$ads
-@@||cf.iadsdk.apple.com^$ads
-@@||metrics.icloud.com^$analytics
-@@||mask.icloud.com^$privacy
-@@||mask-api.fe2.apple-dns.net^$privacy
-@@||mask.apple-dns.net^$privacy
-@@||mask-h2.icloud.com^$privacy
-@@||att-conversions.appsflyersdk.com^$ads
-@@||partiality.itunes.apple.com^$ads
-@@||metrics.icloud.com^$14Jan2025
-@@||mask.icloud.com^$important
+! ============================================================
+! 03. APPLE SERVICES
+! ============================================================
 
+@@||cf.iadsdk.apple.com^
+@@||experiments.apple.com^
+@@||iadsdk.apple.com^
+@@||mask-api.fe2.apple-dns.net^
+@@||mask-h2.icloud.com^
+@@||mask.apple-dns.net^
+@@||mask.icloud.com^
+@@||metrics.icloud.com^
+@@||partiality.itunes.apple.com^
 
-! Byjus Servers 
-@@||sdkgw.us1.twilio.com^$education
-@@||global.stun.twilio.com^$education
-@@||o515678.ingest.sentry.io^$analytics
-@@||m.stripe.com^$payment
-@@||cdn.segment.com^$analytics
-@@||sentry.io^$analytics
+! ============================================================
+! 04. CERTIFICATE AUTHORITIES AND PKI
+! ============================================================
 
-! Grammarly Servers 
-@@||f-log-mac-extension.grammarly.io^$analytics
-@@||treatment.grammarly.com^$analytics
-@@||gnar.grammarly.com^$analytics
-@@||femetrics.grammarly.io^$analytics
-@@||f-log-extension.grammarly.io^$analytics
-@@||data.grammarly.com^$analytics
-@@||f-log-mac-extension.grammarly.io^$14Jan2025
-@@||mac-extension.femetrics.grammarly.io^$14Jan2025
-@@||gnar.grammarly.com^$14Jan2025
-@@||treatment.grammarly.com^$14Jan2025
+@@||digicert.com^
+@@||entrust.net^
+@@||geotrust.com^
+@@||lencr.org^
+@@||verisign.net^
 
-! Microsoft & Teams Related Domains 
-@@||presence.teams.live.com^$telemetry
-@@||nexusrules.officeapps.live.com^$telemetry
-@@||umwatson.events.data.microsoft.com^$telemetry
-@@||e-0009.e-msedge.net^$telemetry
-@@||outlookmobile-office365-tas-msedge-net.e-0009.e-msedge.net^$telemetry
-@@||login.mso.msidentity.com^$telemetry
-@@||teams.nel.measure.office.net^$telemetry
-@@||teams.events.data.microsoft.com^$telemetry
-@@||mobile.events.data.microsoft.com^$telemetry
-@@||mobile.events.data.microsoft.com^$telemetry
+! ============================================================
+! 05. CYBERSECURITY
+! ============================================================
 
-! Adobe Servers 
-@@||cc-api-data.adobe.io^$analytics
-@@||geo2.adobe.com^$analytics
+@@||www.tm.ak.prd.aadg.akadns.net^
 
-! Entertainment Related Sites 
-@@||wl.spotify.com^$streaming
+! ============================================================
+! 06. EDUCATION AND COMMUNICATION SERVICES
+! ============================================================
 
-! CyberSecurity 
-@@||www.tm.ak.prd.aadg.akadns.net^$security
+@@||global.stun.twilio.com^
+@@||sdkgw.us1.twilio.com^
 
-! Certificates 
-@@||digicert.com^$certificates
-@@||entrust.net^$certificates
-@@||geotrust.com^$certificates
-@@||lencr.org^$certificates
-@@||verisign.net^$certificates
+! ============================================================
+! 07. FACEBOOK, INSTAGRAM AND META
+! ============================================================
 
-! Facebook 
-@@|graph-video.facebook.com^$social
-@@|graph.facebook.com^$social
-@@|graph.instagram.com^$social
-@@|api.facebook.com^$social
-@@|chat-.facebook.com^$social
-@@|connect.facebook.com^$social
-@@|connect.facebook.net^$social
-@@|edge-mqtt.facebook.com^$social
-@@|external-.xx.fbcdn.net^$social
-@@|facebook.com^$social
-@@|www.facebook.com^$social
-@@|gateway.facebook.com^$social
-@@|i.instagram.com^$social
-@@|instagram.com^$social
-@@|www.instagram.com^$social
-@@|lm.facebook.com^$social
-@@|mqtt.facebook.com^$social
-@@|msgr*.facebook.com^$social
-@@|platform.instagram.com^$social
-@@|scontent-.xx.fbcdn.net^$social
-@@|star.facebook.com^$social
-@@|web.facebook.com^$social
-@@||6de5baf0-188e-4d24-91d5-d4ed699ce0b0-netseer-ipaddr-assoc.xy.fbcdn.net^$facebook
+@@||6de5baf0-188e-4d24-91d5-d4ed699ce0b0-netseer-ipaddr-assoc.xy.fbcdn.net^
+@@||api.facebook.com^
+@@||cdninstagram.com^
+@@||chat-.facebook.com^
+@@||connect.facebook.com^
+@@||connect.facebook.net^
+@@||edge-mqtt.facebook.com^
+@@||external-.xx.fbcdn.net^
+@@||facebook.com^
+@@||fbcdn.net^
+@@||gateway.facebook.com^
+@@||graph-video.facebook.com^
+@@||graph.facebook.com^
+@@||graph.instagram.com^
+@@||i.instagram.com^
+@@||instagram.com^
+@@||lm.facebook.com^
+@@||mqtt.facebook.com^
+@@||msgr*.facebook.com^
+@@||platform.instagram.com^
+@@||scontent-.xx.fbcdn.net^
+@@||star.facebook.com^
+@@||web.facebook.com^
+@@||www.facebook.com^
+@@||www.instagram.com^
 
-! Facebook CDN 
-@@||cdninstagram.com^$cdn
-@@||fbcdn.net^$cdn
-@@||trk.pinterest.com^$ads
+! ============================================================
+! 08. GITHUB, GITLAB AND DEVELOPMENT SERVICES
+! ============================================================
 
-! Github 
-@@||ghcr.io^$development
-@@||github.com^$development
-@@|github.io^$development
-@@|www.github.io^$development
-@@||github.map.fastly.net^$cdn
-@@||githubapp.com^$development
-@@||githubassets.com^$cdn
-@@||gitlab.com^$development
-@@|githubusercontent.com^$cdn
-@@|www.githubusercontent.com^$cdn
-@@|raw.githubusercontent.com^$cdn
-@@||collector.github.com^$important
+@@||collector.github.com^
+@@||ghcr.io^
+@@||github.com^
+@@||github.io^
+@@||github.map.fastly.net^
+@@||githubapp.com^
+@@||githubassets.com^
+@@||githubusercontent.com^
+@@||gitlab.com^
+@@||raw.githubusercontent.com^
+@@||www.github.io^
+@@||www.githubusercontent.com^
 
-! Movies 
-@@||trk.pinterest.com^$ads
-@@||hqq.to^$streaming
-@@||waaw.to^$streaming
-@@||dood.so^$streaming
-@@||dood.to^$streaming
-@@||dood.la^$streaming
-@@||streamtape.com^$streaming
-@@||doodstream.com^$streaming
-@@||auth-launcher-eu.hismarttv.com^$streaming
+! ============================================================
+! 09. GOOGLE SERVICES
+! ============================================================
 
-! Home Automation 
-@@||conn-us-long5.coolkit.cc^$home_automation
-@@||www.ewelink.cc^$home_automation
-@@||us-apid.coolkit.cc^$home_automation
-@@||us-dispd.coolkit.cc^$home_automation
-@@||us-apia.coolkit.cc^$home_automation
-@@||geller-pa.googleapis.com^$home_automation
-@@||experiments.apple.com^$home_automation
-@@||app-analytics-services.com^$home_automation
-@@||device-provisioning.googleapis.com^$home_automation
-@@||www.google-analytics.com^$analytics
-@@||api.ibeat-analytics.com^$analytics
-@@||amp.casalemedia.com^$ads
-@@||amp.analytics-debugger.com^$analytics
-@@||graph.whatsapp.com^$messaging
-@@||s.youtube.com^$streaming
-@@||app-analytics-services.com^$analytics
-@@||tailscale.com^$home_automation
+@@||beacons.gcp.gvt2.com^
+@@||beacons.gvt1.com^
+@@||beacons.gvt2.com^
+@@||beacons.gvt3.com^
+@@||beacons.gvt4.com^
+@@||beacons2.gvt2.com^
+@@||beacons3.gvt2.com^
+@@||beacons4.gvt2.com^
+@@||beacons5.gvt2.com^
+@@||beacons5.gvt3.com^
+@@||device-provisioning.googleapis.com^
+@@||e2c19.gcp.gvt2.com^
+@@||e2c37.gcp.gvt2.com^
+@@||e2cs39.gcp.gvt2.com^
+@@||firebaseinstallations.googleapis.com^
+@@||firebaselogging-pa.googleapis.com^
+@@||geller-pa.googleapis.com^
 
-! Adguard DNS Allow List 
-@@||device-provisioning.googleapis.com^$home_automation
-@@||firebaseinstallations.googleapis.com^$analytics
-@@||www.googletagmanager.com^$analytics
-@@||firebaselogging-pa.googleapis.com^$analytics
-@@||cf.iadsdk.apple.com^$analytics
-@@||mask.icloud.com^$analytics
-@@||mobile.events.data.microsoft.com^$Azure_Access
-@@||cf.iadsdk.apple.com^$Apple_Services
-@@||mask.icloud.com^$Apple_Services
-@@||dit.whatsapp.net^$Facebook_Services
-@@||collector.github.com^$Azure_Access
-@@||tailscale.com^$Tailscale_VPN
-@@||console.tailscale.com^$Tailscale_VPN
-@@||login.tailscale.com^$Tailscale_VPN
-@@||mobile.events.data.microsoft.com^$important
-@@||cf.iadsdk.apple.com^$important
-@@||mask.icloud.com^$important
-@@||dit.whatsapp.net^$important
-@@||collector.github.com^$important
-@@||dood.so^$important
-@@||waaw.to^$important
+! ============================================================
+! 10. GRAMMARLY
+! ============================================================
 
-! Updated on: 11 Dec 2026
-! Total Domains in this list: 184
+@@||data.grammarly.com^
+@@||f-log-extension.grammarly.io^
+@@||f-log-mac-extension.grammarly.io^
+@@||femetrics.grammarly.io^
+@@||gnar.grammarly.com^
+@@||mac-extension.femetrics.grammarly.io^
+@@||treatment.grammarly.com^
+
+! ============================================================
+! 11. HOME AUTOMATION AND IoT
+! ============================================================
+
+@@||app-analytics-services.com^
+@@||conn-us-long5.coolkit.cc^
+@@||us-apia.coolkit.cc^
+@@||us-apid.coolkit.cc^
+@@||us-dispd.coolkit.cc^
+@@||www.ewelink.cc^
+
+! ============================================================
+! 12. MICROSOFT, AZURE, OFFICE AND TEAMS
+! ============================================================
+
+@@||browser.events.data.microsoft.com^
+@@||e-0009.e-msedge.net^
+@@||ecn.dev.virtualearth.net^
+@@||login.microsoftonline.com^
+@@||login.mso.msidentity.com^
+@@||mobile.events.data.microsoft.com^
+@@||nexusrules.officeapps.live.com^
+@@||outlookmobile-office365-tas-msedge-net.e-0009.e-msedge.net^
+@@||presence.teams.live.com^
+@@||teams.events.data.microsoft.com^
+@@||teams.nel.measure.office.net^
+@@||umwatson.events.data.microsoft.com^
+
+! ============================================================
+! 13. STREAMING AND ENTERTAINMENT
+! ============================================================
+
+@@||auth-launcher-eu.hismarttv.com^
+@@||dood.la^
+@@||dood.so^
+@@||dood.to^
+@@||doodstream.com^
+@@||hqq.to^
+@@||s.youtube.com^
+@@||streamtape.com^
+@@||waaw.to^
+@@||wl.spotify.com^
+
+! ============================================================
+! 14. TAILSCALE VPN
+! ============================================================
+
+@@||console.tailscale.com^
+@@||login.tailscale.com^
+@@||tailscale.com^
+
+! ============================================================
+! 15. WHATSAPP
+! ============================================================
+
+@@||crashlogs.whatsapp.net^
+@@||dit.whatsapp.com^
+@@||dit.whatsapp.net^
+@@||graph.whatsapp.com^
+
+! ============================================================
+! END OF ALLOW LIST
+! ============================================================
