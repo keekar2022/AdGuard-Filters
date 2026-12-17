@@ -186,6 +186,13 @@
 @@||tailscale.com^$Tailscale_VPN
 @@||console.tailscale.com^$Tailscale_VPN
 @@||login.tailscale.com^$Tailscale_VPN
+@@||mobile.events.data.microsoft.com^$important
+@@||cf.iadsdk.apple.com^$important
+@@||mask.icloud.com^$important
+@@||dit.whatsapp.net^$important
+@@||collector.github.com^$important
+@@||dood.so^$important
+@@||waaw.to^$important
 
 ! Updated on: 11 Dec 2026
 ! Total Domains in this list: 184
